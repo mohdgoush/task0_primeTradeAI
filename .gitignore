@@ -1,0 +1,9 @@
+# Ignore data directories
+data/
+outputs/logs/
+
+# Ignore Python virtual environments and caches
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
